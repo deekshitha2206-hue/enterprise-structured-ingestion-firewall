@@ -1,3 +1,4 @@
+
 # Enterprise Structured Ingestion Firewall
 
 An AI-powered customer-support message processing application that analyzes user messages, identifies their intent, assesses risk and priority, and generates structured outputs.
